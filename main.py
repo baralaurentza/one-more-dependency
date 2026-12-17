@@ -26,6 +26,7 @@ LINE = (
 
 
 # Revision: midnight math refusal stays as the punchline.
+# Second pass: 12-byte specificity kept, deadpan voice intact.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
